@@ -3,57 +3,132 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MR. EMAD HANY BADAWY</title>
+<title>Mr. Emad Hany Badawy | English</title>
 <style>
-body{margin:0;font-family:Arial;background:#0f0f0f;color:#fff;text-align:center}
-.welcome{background:#facc15;color:#000;padding:25px 15px}
-.welcome h1{font-size:32px;margin:5px 0}
-.welcome p{font-size:19px;font-weight:bold;margin:5px}
-header{padding:30px 15px}
-header h2{color:#facc15;font-size:28px}
-img{width:92%;max-width:380px;border-radius:18px;border:3px solid #facc15;margin:15px 0}
-.box{background:#1c1c1c;margin:15px;padding:22px;border-radius:18px}
-h2{color:#facc15}
-p{color:#ddd;font-size:17px;line-height:1.7}
-.btn{display:inline-block;background:#facc15;color:#000;padding:14px 30px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px}
-.green{background:#25D366;color:#fff}
+*{box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+body{margin:0;background:#000;color:#fff;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+#welcome{position:fixed;inset:0;z-index:200;background:radial-gradient(circle at top,#e60000,#000 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;transition:.8s}
+#welcome.hide{opacity:0;pointer-events:none;transform:scale(1.3)}
+.welcome-3d{font-size:44px;font-weight:900;line-height:1.25;text-shadow:0 4px 0 #fff,0 8px 0 #e60000,0 15px 0 #000,0 25px 40px #000;transform:perspective(700px) rotateX(18deg);animation:float 1.8s infinite alternate}
+@keyframes float{from{transform:perspective(700px) rotateX(18deg) translateY(0)}to{transform:perspective(700px) rotateX(18deg) translateY(-18px)}}
+.welcome-3d span{color:#ff1a1a;background:#fff;padding:0 12px;border-radius:12px}
+#welcome .sub{background:#fff;color:#000;padding:12px 20px;border-radius:30px;font-weight:800;margin-top:15px}
+#welcome button{margin-top:22px;background:#e60000;color:#fff;border:2px solid #fff;padding:16px 40px;border-radius:30px;font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 10px 0 #7a0000,0 20px 30px rgba(0,0,0,.6)}
+header{padding:28px 15px;text-align:center;background:linear-gradient(135deg,#e60000,#000,#e60000);border-bottom:4px solid #e60000}
+header h1{font-size:30px;margin:0;text-shadow:0 4px 0 #000;letter-spacing:1px}
+header .name{background:#e60000;color:#fff;display:inline-block;padding:8px 20px;border-radius:20px;font-weight:900;margin-top:10px;font-size:20px;border:2px solid #fff}
+header .eng-name{background:#fff;color:#e60000;display:block;width:fit-content;margin:10px auto 0;padding:6px 18px;border-radius:20px;font-weight:900;font-size:16px;letter-spacing:1px}
+header .years{display:block;margin-top:10px;font-weight:700}
+.master{margin:15px;background:#111;color:#fff;border-radius:28px;overflow:hidden;text-align:center;padding-bottom:16px;transform:perspective(900px) rotateX(4deg);box-shadow:0 25px 50px rgba(230,0,0,.4),0 0 0 4px #e60000}
+.master img{width:100%;height:380px;object-fit:cover;object-position:top}
+.master h2{margin:12px 0 2px;font-size:28px}
+.master .job{color:#ff1a1a;font-weight:900}
+.master .desc{background:#1a1a1a;padding:10px;margin:10px 15px;border-radius:15px;font-weight:700;border:1px solid #e60000}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:5px 15px}
+.card{background:linear-gradient(145deg,#1a0000,#000);border:2px solid #e60000;border-radius:22px;padding:18px 10px;text-align:center;cursor:pointer;transition:.3s;box-shadow:0 15px 30px rgba(230,0,0,.3)}
+.card:hover{transform:perspective(600px) rotateY(12deg) rotateX(8deg) scale(1.03)}
+.card .icon{font-size:50px}
+.card h3{margin:8px 0 3px;font-size:20px}
+.card small{color:#bbb}
+.btn{display:block;margin:14px 15px;background:#e60000;color:#fff;text-align:center;padding:17px;border-radius:16px;font-size:20px;font-weight:900;box-shadow:0 10px 20px rgba(230,0,0,.4);border:2px solid #fff}
+.btn.black{background:#000;border:2px solid #e60000}
+.btn.white{background:#fff;color:#e60000;border:2px solid #e60000}
+.section{margin:15px;background:#0a0a0a;border-radius:22px;padding:16px;border:2px solid #e60000}
+.section h2{margin-top:0;color:#ff1a1a}
+.section img{width:100%;border-radius:16px;transform:perspective(700px) rotateY(-6deg) rotateX(3deg);box-shadow:0 18px 35px rgba(230,0,0,.4)}
+.years-box{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:12px}
+.years-box div{background:#e60000;padding:12px;border-radius:15px;text-align:center;font-weight:900;transform:perspective(500px) rotateX(8deg);border:1px solid #fff}
+.kamal{border:2px solid #e60000!important;text-align:center;background:linear-gradient(180deg,#1a0000,#000)}
+.kamal img{border-radius:50%;width:190px;height:190px;object-fit:cover;border:6px solid #e60000;transform:none!important}
+.kamal .dua{background:#fff;color:#000;padding:14px;border-radius:15px;font-weight:700;line-height:1.7}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.modal-box{background:#fff;color:#000;border-radius:28px;padding:28px;width:100%;max-width:420px;text-align:center;transform:perspective(800px) rotateX(12deg) rotateY(-12deg);box-shadow:0 30px 60px rgba(230,0,0,.5);animation:pop .4s;border:4px solid #e60000}
+@keyframes pop{from{transform:perspective(800px) rotateX(30deg) scale(.8)}to{transform:perspective(800px) rotateX(12deg) rotateY(-12deg) scale(1)}}
+.modal-box .big{font-size:55px}
+.modal-box a{display:block;background:#e60000;color:#fff;padding:15px;border-radius:13px;margin-top:14px;font-weight:900;font-size:18px}
+.close{background:#000!important;color:#fff!important}
+footer{text-align:center;padding:22px;color:#aaa;line-height:1.7}
 </style>
 </head>
 <body>
 
-<div class="welcome">
-<p>أهلا بيك 👋 نورت موقعنا</p>
-<h1>أهلا بيك في موقع مستر عماد هاني بدوي</h1>
-<p>أستاذ اللغة الإنجليزية - الثانوية العامة - بني سويف</p>
+<div id="welcome">
+  <div class="welcome-3d">أهلاً بيك يا بطل 👋<br><span>في عالم الإنجليزي</span><br>مع مستر عماد</div>
+  <div class="sub">من 3 إعدادي لـ 2 ثانوي - هتقفل إنجليزي يعني هتقفل 💪</div>
+  <button onclick="enterSite()">ادخل الموقع 🚀</button>
 </div>
 
 <header>
-<h2>MR. EMAD HANY BADAWY</h2>
-<a class="btn green" href="https://wa.me/201000000000">احجز مكانك واتساب</a>
+  <h1>MR. EMAD HANY BADAWY</h1>
+  <div class="name">مستر عماد هاني بدوي</div>
+  <div class="eng-name">Emad Hany Badawy - English Teacher</div>
+  <span class="years">مدرس لغة إنجليزية | من 3 إعدادي إلى 2 ثانوي</span>
 </header>
 
-<div class="box">
-<img src="emad.jpg">
-<h2>مستر عماد هاني بدوي</h2>
-<p>شرح مبسط - متابعة مستمرة - الدرجة النهائية هدفنا</p>
+<div class="master">
+  <img src="emad.jpg">
+  <h2>مستر عماد هاني بدوي</h2>
+  <div class="job">MR. EMAD HANY BADAWY - ENGLISH TEACHER</div>
+  <div class="desc">شرح من الصفر - تبسيط - مذكرات قوية<br>امتحانات - متابعة - تقفيل نهائي</div>
+  <div>⭐⭐⭐⭐⭐</div>
 </div>
 
-<div class="box">
-<img src="takreem.jpg">
-<h2>تكريم أوائل الطلبة</h2>
-<p>بنحتفل دايما بتفوق ولادنا</p>
+<div class="grid">
+  <div class="card" onclick="openModal('notes')"><div class="icon">📚</div><h3>المذكرات</h3><small>دوس و اطلبها واتساب</small></div>
+  <div class="card" onclick="openModal('booking')"><div class="icon">📝</div><h3>احجز معاه</h3><small>احجز مكانك دلوقتي</small></div>
+  <div class="card" onclick="openModal('grades')"><div class="icon">🏆</div><h3>الأوائل</h3><small>شوف أبطال المستر</small></div>
+  <div class="card" onclick="openModal('kamalModal')"><div class="icon">🕊️</div><h3>ذكرى كمال</h3><small>رحمه الله</small></div>
 </div>
 
-<div class="box">
-<img src="kamal.jpg">
-<h2>من ذكرياتنا الحلوة</h2>
-<p>أحلى أيام مع أحلى طلبة</p>
+<a class="btn" href="https://wa.me/201149308864?text=السلام%20عليكم%20يا%20مستر%20عماد%20عايز%20احجز%20معاك" target="_blank">احجز مع مستر عماد واتساب 💬</a>
+<a class="btn black" href="https://wa.me/201149308864?text=السلام%20عليكم%20يا%20مستر%20عماد%20عايز%20المذكرات" target="_blank">اطلب المذكرات واتساب 📚</a>
+<a class="btn white" href="tel:01149308864">اتصل بالمستر 📞 01149308864</a>
+
+<div class="section">
+  <h2>📖 المراحل اللي بيديها المستر</h2>
+  <div class="years-box"><div>3 إعدادي</div><div>1 ثانوي</div><div>2 ثانوي</div></div>
+  <p>شرح - حل - واجبات - امتحانات شاملة كل حصة</p>
 </div>
 
-<div class="box">
-<h2>للحجز والاستفسار</h2>
-<a class="btn green" href="https://wa.me/201000000000">كلمنا واتساب</a>
+<div class="section">
+  <h2>🏆 حفلة تكريم الأوائل</h2>
+  <p>أبطال مستر عماد اللي شرفوه و قفلوا الإنجليزي</p>
+  <img src="takreem.jpg">
+  <p style="text-align:center;font-weight:800">عقبال ما تكون انت البطل الجاي 🏆</p>
 </div>
 
+<div class="section kamal">
+  <img src="kamal.jpg">
+  <h2>في ذكرى الطالب كمال - رحمه الله 🕊️</h2>
+  <p>كان من الطلاب المتفوقين و من أوائل طلاب مستر عماد</p>
+  <div class="dua">اللهم ارحم كمال و اغفر له و اجعله في الفردوس الأعلى<br>اللهم اجعل علمه و اجتهاده شفيعاً له<br>و صبّر أهله و أحبابه 🤲</div>
+</div>
+
+<footer>Mr. Emad Hany Badawy<br>مستر عماد هاني بدوي<br>01149308864 - من 3 إعدادي لـ 2 ثانوي<br>صُنع بحب لطلاب المستر ❤️</footer>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <div class="big" id="mIcon">📚</div>
+    <h2 id="mTitle">المذكرات</h2>
+    <p id="mText"></p>
+    <a id="mLink" href="#" target="_blank">ابعت للمستر واتساب 💬</a>
+    <a class="close" href="javascript:void(0)" onclick="closeModal()">اقفل ✖️</a>
+  </div>
+</div>
+
+<script>
+function enterSite(){document.getElementById('welcome').classList.add('hide')}
+function openModal(type){
+  let t=document.getElementById('mTitle'),x=document.getElementById('mText'),l=document.getElementById('mLink'),i=document.getElementById('mIcon');
+  if(type=='notes'){i.innerText='📚';t.innerText='المذكرات';x.innerText='دوس على الزرار و المستر هيبعتلك المذكرات على الواتساب على طول، قوله انت في سنة كام';l.href='https://wa.me/201149308864?text=السلام%20عليكم%20يا%20مستر%20عماد%20عايز%20المذكرات';}
+  if(type=='booking'){i.innerText='📝';t.innerText='احجز معاه';x.innerText='احجز مكانك مع مستر عماد من 3 اعدادي لـ 2 ثانوي، الأماكن محدودة';l.href='https://wa.me/201149308864?text=السلام%20عليكم%20يا%20مستر%20عماد%20عايز%20احجز%20معاك';}
+  if(type=='grades'){i.innerText='🏆';t.innerText='الأوائل';x.innerText='شوف صور التكريم تحت في الموقع، و خليك انت البطل الجاي';l.href='https://wa.me/201149308864?text=عايز%20ابقى%20من%20الاوائل%20يا%20مستر';}
+  if(type=='kamalModal'){i.innerText='🕊️';t.innerText='ذكرى كمال';x.innerText='اللهم ارحم كمال و اغفر له و اجعله في الفردوس الأعلى';l.href='https://wa.me/201149308864?text=ربنا%20يرحم%20كمال';}
+  document.getElementById('modal').classList.add('open')
+}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+</script>
 </body>
 </html>
